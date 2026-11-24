@@ -1,0 +1,4 @@
+interface:
+  display_name: "Access QRIS UX"
+  short_description: "UX pembayaran QRIS dan akses tiket berbasis riset"
+  default_prompt: "Gunakan $access-qris-ux untuk meninjau perubahan alur QRIS terhadap PRD dan menguji kontinuitas pesanan."
