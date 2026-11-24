@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const design=fs.readFileSync('DESIGN.md','utf8');
+const css=fs.readFileSync('dist/styles.css','utf8');
+const app=fs.readFileSync('dist/app.js','utf8');
+for(const match of design.matchAll(/^  ([\w-]+): "(#[\da-fA-F]{6})"$/gm))assert.ok(css.includes(`--${match[1]}:${match[2]}`),`Token drift: ${match[1]}`);
+for(const file of ['dist/index.html','dist/app.js','dist/styles.css','dist/domain.mjs','dist/assets/favicon.svg','DESIGN.md','UX-CONTRACT.md','PRODUCT.md'])assert.ok(fs.statSync(file).size>0,file);
+assert.equal(/(?:window\.)?(?:alert|confirm|prompt)\s*\(/.test(app),false,'Native dialog found');
+assert.equal(/href=["']#["']/.test(app),false,'Empty navigation target');
+assert.ok(app.includes('novalidate'));
+assert.ok(css.includes('scrollbar-color:'));
+assert.ok(css.includes('prefers-reduced-motion'));
+assert.ok(css.includes('forced-colors'));
+console.log('Verified: design tokens, required files, forms, dialog policy, scrollbar, reduced motion and forced colors.');
