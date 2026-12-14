@@ -15,7 +15,7 @@ Kuesioner diisi setelah peserta mencoba ketiga tugas. Formulir memuat kode peser
 
 ## 2. Bukti penyebaran
 
-Bukti penyebaran belum tersedia. Catatan penyebaran memuat tanggal, media, jumlah penerima, dan dokumentasi yang diizinkan peserta untuk dibagikan. Untuk penyebaran melalui grup atau pesan langsung, bukti dapat berupa tangkapan layar pesan beserta tanggal setelah nama, nomor telepon, dan informasi pribadi disamarkan.
+Tangkapan layar memperlihatkan pesan berisi tautan Google Forms Kuesioner Usability Access QRIS di grup WhatsApp pada pukul 02.57. Penanda hari yang terlihat adalah “Today”. Tanggal kalender pengiriman dan jumlah penerima belum terverifikasi.
 
 ## 3. Analisis hasil kuesioner
 
