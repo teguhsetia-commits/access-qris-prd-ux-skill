@@ -22,4 +22,10 @@ Respons peserta belum tersedia. Analisis merangkum jumlah respons sah, median sk
 
 ## 4. Analisis UX
 
-Hasil sesi peserta belum tersedia. Rekap per tugas memuat keberhasilan mandiri, keberhasilan dengan bantuan, atau gagal, beserta waktu, kesalahan, dan komentar. Temuan dilaporkan menurut dampak, frekuensi, prioritas, rekomendasi, dan indikator uji ulang. Pemeriksaan teknis T1–T3 tersedia di [Worksheet 13](https://docs.google.com/document/d/1VHVfpi7uaoRrH4I3MxCPb1KZbAZ4Dx2kW46BWXCUabg).
+Peninjauan teknis pada 14 Desember 2026 menghasilkan tiga hal untuk diperiksa dalam sesi peserta.
+
+- **T1.** Menu Lokal menyediakan rute Waru–Wonokromo dan nominal Rp6.000 terlihat pada QRIS Supas. Sesi pengguna akan menilai apakah pilihan Lokal mudah ditemukan dan dipahami.
+- **T2.** Tombol Lanjutkan pembayaran tersedia dari kartu dan detail pesanan. Identitas QR dan kedua batas waktu bertahan setelah halaman dimuat ulang. Usulan desain memperjelas pada kartu bahwa tombol membuka QRIS yang sama.
+- **T3.** Setelah gangguan sementara, layar memberi pesan bahwa status belum dapat diperbarui. Pengecekan kedua menampilkan tiket digital. Kejelasan label tindakan cek ulang menjadi prioritas evaluasi karena salah memahami status dapat memicu percobaan pembayaran ganda.
+
+Hasil sesi peserta belum tersedia. Rekap per tugas memuat keberhasilan, waktu, kesalahan, dan komentar. Temuan dilaporkan menurut dampak, frekuensi, prioritas, rekomendasi, dan indikator uji ulang. Rincian teknis tersedia di [Worksheet 13](https://docs.google.com/document/d/1VHVfpi7uaoRrH4I3MxCPb1KZbAZ4Dx2kW46BWXCUabg).
