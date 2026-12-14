@@ -19,7 +19,9 @@ Bukti penyebaran belum tersedia. Catatan penyebaran memuat tanggal, media, jumla
 
 ## 3. Analisis hasil kuesioner
 
-Respons peserta belum tersedia. Analisis merangkum jumlah respons sah, median skor T1–T3, alasan di balik skor, dan tema komentar berulang.
+Pada 15 Desember 2026, tiga respons dengan kode peserta berbeda tercatat. Semua peserta memberi nilai 7 dari 7 untuk T1, T2, dan T3. Median tiap tugas adalah 7 dari 7. Ketiga komentar bernada positif dan tidak menyebutkan langkah yang membingungkan. Dua responden secara khusus menyebut alur pemesanan mudah dipahami.
+
+Skor menunjukkan persepsi kemudahan dari tiga responden. Status penyelesaian tugas, durasi, dan bantuan belum tercatat di lembar moderator.
 
 ## 4. Analisis UX
 
@@ -29,4 +31,4 @@ Peninjauan teknis pada 14 Desember 2026 menghasilkan tiga hal untuk diperiksa da
 - **T2.** Tombol Lanjutkan pembayaran tersedia dari kartu dan detail pesanan. Identitas QR dan kedua batas waktu bertahan setelah halaman dimuat ulang. Usulan desain memperjelas pada kartu bahwa tombol membuka QRIS yang sama.
 - **T3.** Setelah gangguan sementara, layar memberi pesan bahwa status belum dapat diperbarui. Pengecekan kedua menampilkan tiket digital. Kejelasan label tindakan cek ulang menjadi prioritas evaluasi karena salah memahami status dapat memicu percobaan pembayaran ganda.
 
-Hasil sesi peserta belum tersedia. Rekap per tugas memuat keberhasilan, waktu, kesalahan, dan ucapan langsung peserta saat menggunakan prototipe (think aloud). Temuan dilaporkan menurut frekuensi, keparahan, prioritas, rekomendasi, dan indikator uji ulang. Rincian teknis tersedia di [Worksheet 13](https://docs.google.com/document/d/1VHVfpi7uaoRrH4I3MxCPb1KZbAZ4Dx2kW46BWXCUabg).
+Kuesioner belum menunjukkan masalah yang dilaporkan peserta. Berdasarkan dampak potensial pada pemeriksaan teknis, uji lanjut dapat memprioritaskan pemahaman status pada T3, identitas QRIS pada T2, dan keterlihatan layanan Lokal pada T1. Frekuensi dan keparahan masalah pada peserta belum dapat dinilai dari data yang tersedia. Rincian tersedia di [Worksheet 13](https://docs.google.com/document/d/1VHVfpi7uaoRrH4I3MxCPb1KZbAZ4Dx2kW46BWXCUabg).
