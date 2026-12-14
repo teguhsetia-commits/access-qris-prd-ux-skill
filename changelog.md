@@ -2,6 +2,11 @@
 
 Catatan ini disusun pada 24 November 2026 dari hasil kerja dan riwayat source yang tersedia. Entri 23 November merupakan rekonstruksi perubahan yang terdokumentasi, bukan klaim bahwa changelog atau UX Skill lokal sudah tersedia sejak awal. Versi di bawah adalah label dokumentasi proyek, bukan Git tag/release yang telah diterbitkan.
 
+## 1.1.1 — 2026-12-14
+
+- Menerbitkan prototipe di [Vercel](https://access-qris-worksheet13.vercel.app/) dan memeriksa akses publik serta alur T1–T3.
+- Menambahkan perbandingan implementasi dengan baseline PRD Only dan instrumen pengujian Worksheet 13.
+
 ## 1.1.0 — 2026-11-24
 
 - Membuat repo private khusus `teguhsetia-commits/access-qris-prd-ux-skill` melalui akun browser yang diverifikasi, sesuai permintaan pengguna. Unggah source terpisah dari deployment website; server tetap berhenti.

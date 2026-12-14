@@ -9,9 +9,11 @@
 | Produk yang dievaluasi | Access by KAI |
 | Bentuk implementasi | Website prototipe sebelum tahap mobile |
 | Versi dokumen | 1.1 — 24 November 2026 |
-| Status | Prototipe lokal; repositori khusus PRD + UX Skill tersedia |
+| Status | Prototipe publik di Vercel |
 | Pemilik GitHub tujuan | [teguhsetia-commits](https://github.com/teguhsetia-commits) |
-| Repositori GitHub | [teguhsetia-commits/access-qris-prd-ux-skill](https://github.com/teguhsetia-commits/access-qris-prd-ux-skill) — private |
+| Repositori GitHub | [teguhsetia-commits/access-qris-prd-ux-skill](https://github.com/teguhsetia-commits/access-qris-prd-ux-skill) |
+| Website | [Prototipe PRD + UX Skill di Vercel](https://access-qris-worksheet13.vercel.app/) |
+| Perbandingan dan pengujian | [Perbandingan PRD Only dan PRD + UX Skill](PERBANDINGAN.md), [Pengujian UX Worksheet 13](PENGUJIAN-UX.md) |
 
 Dokumen README ini adalah **Product Requirements Document (PRD)** sekaligus pintu masuk pengumpulan. Website merupakan prototipe akademik; seluruh transaksi disimulasikan dan tidak berafiliasi dengan KAI. Versi ini memakai pendekatan UX dan bukan hasil eksperimen PRD Only. Jangan menganggap dua salinan kode yang sama sebagai pembandingan kedua pendekatan.
 
@@ -174,7 +176,7 @@ Buka **http://127.0.0.1:4173/**. Hentikan dari terminal dengan **Ctrl+C**. Data 
 
 Paket source dapat diekspor ulang dengan `python scripts/package_submission.py --output <folder-kosong-di-workspace>`. Helper hanya memakai pustaka standar Python, tidak menjalankan server, mengecualikan konfigurasi hosting dan bukti privat, serta membuat ZIP dan manifest hash. Pilih folder baru untuk ekspor berikutnya agar paket yang sudah direview tidak tertimpa.
 
-Mulai 23 November 2026, pengguna memilih pengerjaan lokal. **Jangan mengaktifkan server, menerbitkan ke hosting atau membuka port jaringan tanpa permintaan berikutnya.** Server tidak dijalankan saat pengumpulan. Pada 24 November pengguna mengizinkan pembuatan dan pengisian repo baru PRD + UX melalui akun yang login di browser. Penyimpanan source di GitHub bukan deployment website; tidak ada deployment baru untuk pengumpulan ini.
+Versi pengumpulan tersedia di [Vercel](https://access-qris-worksheet13.vercel.app/). Hosting menyajikan folder `dist/`. Data pesanan simulasi tersimpan melalui localStorage pada browser.
 
 ## 12. Validasi dan status pengumpulan
 
@@ -187,17 +189,18 @@ Dua belas tes domain mencakup identitas/deadline, masa QR, pembaruan kode, verif
 
 | Ketentuan jalur PRD + UX Skill | Bukti lokal | Status |
 |---|---|---|
-| Repo GitHub terpisah dari PRD Only | [teguhsetia-commits/access-qris-prd-ux-skill](https://github.com/teguhsetia-commits/access-qris-prd-ux-skill) | Repo khusus jalur ini; private. |
+| Repo GitHub terpisah dari PRD Only | [teguhsetia-commits/access-qris-prd-ux-skill](https://github.com/teguhsetia-commits/access-qris-prd-ux-skill) | Repo publik untuk jalur ini. |
 | PRD dalam README | Dokumen ini | Siap lokal. |
 | changelog.md | [changelog.md](changelog.md) | Siap lokal; tidak mengarang riwayat commit. |
 | UX Skill lengkap | [.agents/skills/access-qris-ux/](.agents/skills/access-qris-ux/SKILL.md) | Siap lokal; validator format dan review skenario dicatat terpisah. |
 | Enam spesifikasi mengikuti contoh | PRD, UX-SPEC, DESIGN-SYSTEM, INTERACTION-SPEC, ACCEPTANCE-CRITERIA, AGENTS | Tersedia dalam Markdown; status penerimaan tidak diasumsikan lulus seluruhnya. |
 | agent.md | [agent.md](agent.md) | Siap lokal. |
 | Source code | `dist/`, `tests/`, `server.mjs`, `verify.mjs` | Tersedia. |
-| Deployment daring | Belum disiapkan untuk akun tujuan | Menunggu permintaan; saat ini mode lokal. |
+| Deployment daring | [Website Vercel](https://access-qris-worksheet13.vercel.app/) | Tautan publik dan alur T1–T3 telah diperiksa. |
+| Perbandingan | [PERBANDINGAN.md](PERBANDINGAN.md) | Perbandingan implementasi dan pemeriksaan teknis. |
 
 ## 13. Risiko dan langkah berikutnya
 
 Risiko utama adalah menyamakan perilaku demo dengan transaksi nyata, menyalin data pribadi dari bukti HP, atau mengklaim peningkatan UX sebelum pengukuran. Simulasi selalu dilabeli, bukti asli tetap privat, dan klaim dibatasi pada pemeriksaan yang tercatat.
 
-Langkah berikutnya: review berkas dan riwayat pada repo ini. Repo private memerlukan akses yang sesuai bila akan dibagikan kepada dosen; perubahan visibilitas atau undangan dilakukan atas permintaan pengguna. Setelah website disetujui, lakukan pengujian pengguna dan tetapkan rencana mobile. Bila memerlukan deployment daring, pilih hosting dan izin publikasi sesuai instruksi berikutnya.
+Hasil pengujian bersama pengguna akan melengkapi [dokumen Pengujian UX](PENGUJIAN-UX.md).
