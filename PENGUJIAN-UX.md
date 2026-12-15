@@ -15,7 +15,7 @@ Kuesioner diisi setelah peserta mencoba ketiga tugas. Formulir memuat kode peser
 
 ## 2. Bukti penyebaran
 
-Tangkapan layar memperlihatkan pesan berisi tautan Google Forms Kuesioner Usability Access QRIS di grup WhatsApp pada pukul 02.57. Penanda hari yang terlihat adalah “Today”. Tanggal kalender pengiriman dan jumlah penerima belum terverifikasi.
+Dokumentasi WhatsApp memperlihatkan tautan Google Forms Kuesioner Usability Access QRIS dibagikan melalui grup pada 15 Desember 2026 pukul 02.57 WIB. Tanggal merujuk pada penanda “Today” dan tanggal 15 Desember 2026 pada bilah tugas di tangkapan layar. Jumlah penerima belum terverifikasi.
 
 ## 3. Analisis hasil kuesioner
 
